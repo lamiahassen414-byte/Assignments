@@ -1,4 +1,4 @@
-package Assignments;
+package assignment_2;
 
 import java.util.LinkedList;
 import java.util.Queue;
